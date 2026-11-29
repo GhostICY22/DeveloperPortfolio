@@ -1,0 +1,15 @@
+==========================================
+Name: Harsh Kumar | Roll No: 2601730299
+Date: Sun Nov 29 06:31:34 UTC 2026
+==========================================
+CPU Model: AMD Ryzen AI 7 350 w/ Radeon 860M
+CPU Cores: 16
+Memory: Total: 11Gi, Used: 613Mi
+
+Top 3 Processes by CPU Usage:
+    PID COMMAND         %CPU
+      1 systemd          0.0
+     86 systemd-udevd    0.0
+   1227 bash             0.0
+==========================================
+Report generated successfully.
